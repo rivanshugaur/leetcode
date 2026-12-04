@@ -302,6 +302,7 @@
 | [0181-employees-earning-more-than-their-managers](https://github.com/rivanshugaur/leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0184-department-highest-salary](https://github.com/rivanshugaur/leetcode/tree/master/0184-department-highest-salary) |
 | [0185-department-top-three-salaries](https://github.com/rivanshugaur/leetcode/tree/master/0185-department-top-three-salaries) |
+| [0197-rising-temperature](https://github.com/rivanshugaur/leetcode/tree/master/0197-rising-temperature) |
 | [0550-game-play-analysis-iv](https://github.com/rivanshugaur/leetcode/tree/master/0550-game-play-analysis-iv) |
 | [0584-find-customer-referee](https://github.com/rivanshugaur/leetcode/tree/master/0584-find-customer-referee) |
 | [0585-investments-in-2016](https://github.com/rivanshugaur/leetcode/tree/master/0585-investments-in-2016) |
