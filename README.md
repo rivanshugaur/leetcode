@@ -313,6 +313,7 @@
 | [1204-last-person-to-fit-in-the-bus](https://github.com/rivanshugaur/leetcode/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/rivanshugaur/leetcode/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/rivanshugaur/leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+| [1661-average-time-of-process-per-machine](https://github.com/rivanshugaur/leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1757-recyclable-and-low-fat-products](https://github.com/rivanshugaur/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/rivanshugaur/leetcode/tree/master/1873-calculate-special-bonus) |
 ## Recursion
