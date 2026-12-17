@@ -73,6 +73,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/rivanshugaur/leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/rivanshugaur/leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/rivanshugaur/leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/rivanshugaur/leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/rivanshugaur/leetcode/tree/master/0070-climbing-stairs) |
@@ -137,6 +138,7 @@
 | [0001-two-sum](https://github.com/rivanshugaur/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rivanshugaur/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/rivanshugaur/leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/rivanshugaur/leetcode/tree/master/0013-roman-to-integer) |
 | [0076-minimum-window-substring](https://github.com/rivanshugaur/leetcode/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/rivanshugaur/leetcode/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/rivanshugaur/leetcode/tree/master/0217-contains-duplicate) |
@@ -151,6 +153,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rivanshugaur/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/rivanshugaur/leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/rivanshugaur/leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/rivanshugaur/leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/rivanshugaur/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/rivanshugaur/leetcode/tree/master/0022-generate-parentheses) |
